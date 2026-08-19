@@ -1,3 +1,5 @@
+
+
 ### 项目简介
 
 本项目是由C++实现的web服务器，采用高效的Reactor事件分发模式，支持高并发的http请求。
@@ -14,7 +16,6 @@ cmake 3.1.5
 ### 项目构建方法
 
 ```
-git init
 git clone https://github.com/Fizell/webServer.git
 cd webServer
 mkdir build
